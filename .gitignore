@@ -1,0 +1,15 @@
+# Build
+/target/
+
+# Env
+/.env
+/.env.*
+
+# IDE/OS
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log
